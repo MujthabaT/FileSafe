@@ -7,11 +7,28 @@ The application is deployed on AWS EC2 using Docker Compose and Terraform, with 
 
 **Live Application:** [https://mujthaba.in](https://mujthaba.in)
 
+
 ## Screenshots
 
-| Sign In | Home | Dashboard | Grafana |
-|---------|------|-----------|---------|
-| ![signin](screenshots/signin.png) | ![home](screenshots/home.png) | ![dashboard](screenshots/dashboard.png) | ![grafana](screenshots/grafana.png) |
+<table>
+  <tr>
+    <th>Sign In</th>
+    <th>Home</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/signin.png" width="420" alt="Sign In"></td>
+    <td><img src="screenshots/home.png" width="420" alt="Home"></td>
+  </tr>
+  <tr>
+    <th>Dashboard</th>
+    <th>Grafana Monitoring</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/dashboard.png" width="420" alt="Dashboard"></td>
+    <td><img src="screenshots/grafana.png" width="420" alt="Grafana Monitoring"></td>
+  </tr>
+</table>
+
 
 ## Why FileSafe?
 
